@@ -1,0 +1,1514 @@
+{
+"01 People/01 Leaders and politicians/Adolf Hitler": {
+"lv": 3,
+"ko": "아돌프 히틀러",
+"kind": "sum",
+"h": "503abbc66ad6",
+"e": "56b69cb9cd6c"
+},
+"01 People/01 Leaders and politicians/Alexander the Great": {
+"lv": 3,
+"ko": "알렉산드로스 대왕",
+"kind": "sum",
+"h": "d0afa87d3216",
+"e": "7a1aff0ff63b"
+},
+"01 People/01 Leaders and politicians/Napoleon": {
+"lv": 3,
+"ko": "나폴레옹",
+"kind": "sum",
+"h": "a1b2f4a5f404",
+"e": "3c911f9f23b0"
+},
+"01 People/01 Leaders and politicians/Nelson Mandela": {
+"lv": 3,
+"ko": "넬슨 만델라",
+"kind": "sum",
+"h": "9e27d8993db1",
+"e": "f9d279de5d8a"
+},
+"01 People/03 Artists/Leonardo da Vinci": {
+"lv": 3,
+"ko": "레오나르도 다빈치",
+"kind": "sum",
+"h": "c2b6f491fa72",
+"e": "3635b9d51416"
+},
+"01 People/04 Philosophers and social scientists/Aristotle": {
+"lv": 3,
+"ko": "아리스토텔레스",
+"kind": "full",
+"h": "b1ea959037fa",
+"e": "0f0cbfb79a2e"
+},
+"01 People/04 Philosophers and social scientists/Confucius": {
+"lv": 3,
+"ko": "공자",
+"kind": "sum",
+"h": "b608246cbe6a",
+"e": "ff8ace10c5ea"
+},
+"01 People/05 Writers/William Shakespeare": {
+"lv": 3,
+"ko": "윌리엄 셰익스피어",
+"kind": "sum",
+"h": "e17ee3e244ca",
+"e": "037fc49a6899"
+},
+"01 People/06 Musicians/Johann Sebastian Bach": {
+"lv": 3,
+"ko": "요한 제바스티안 바흐",
+"kind": "sum",
+"h": "5493fa5d055d",
+"e": "a8d85520512d"
+},
+"01 People/06 Musicians/Michael Jackson": {
+"lv": 3,
+"ko": "마이클 잭슨",
+"kind": "sum",
+"h": "284f3ee4a365",
+"e": "1378b9b3e93f"
+},
+"01 People/06 Musicians/Wolfgang Amadeus Mozart": {
+"lv": 3,
+"ko": "볼프강 아마데우스 모차르트",
+"kind": "sum",
+"h": "3233a45a1358",
+"e": "798e904fc1c9"
+},
+"01 People/08 Scientists and inventors/Albert Einstein": {
+"lv": 3,
+"ko": "알베르트 아인슈타인",
+"kind": "full",
+"h": "6dc19011c88c",
+"e": "545a7b94a9de"
+},
+"01 People/08 Scientists and inventors/Isaac Newton": {
+"lv": 3,
+"ko": "아이작 뉴턴",
+"kind": "sum",
+"h": "8e3bd464e25a",
+"e": "e77ccf054eaf"
+},
+"01 People/10 Religious figures/Jesus": {
+"lv": 3,
+"ko": "예수",
+"kind": "sum",
+"h": "82255507895f",
+"e": "31de5a9c621c"
+},
+"01 People/10 Religious figures/Muhammad": {
+"lv": 3,
+"ko": "무함마드",
+"kind": "sum",
+"h": "6095800d4a53",
+"e": "dafb9d53e77a"
+},
+"02 History/01 General/Archaeology": {
+"lv": 3,
+"ko": "고고학",
+"kind": "sum",
+"h": "d8d6e3846496",
+"e": "6693191837ad"
+},
+"02 History/01 General/Civilization": {
+"lv": 2,
+"ko": "문명",
+"kind": "full",
+"h": "bb0204d1c55b",
+"e": "56f2907ee420"
+},
+"02 History/01 General/History": {
+"lv": 2,
+"ko": "역사",
+"kind": "full",
+"h": "dc2ae9c34e9e",
+"e": "aeed140bd682"
+},
+"02 History/01 General/Human history": {
+"lv": 2,
+"ko": "인류사",
+"kind": "full",
+"h": "35b22e520761",
+"e": "3d9b93ed4709"
+},
+"02 History/04 Prehistory/Prehistory": {
+"lv": 2,
+"ko": "선사 시대",
+"kind": "full",
+"h": "36f5b15cbad5",
+"e": "60a123f9161f"
+},
+"02 History/05 Ancient history/Ancient Egypt": {
+"lv": 3,
+"ko": "고대 이집트",
+"kind": "sum",
+"h": "ede89495045b",
+"e": "72b6930c9502"
+},
+"02 History/05 Ancient history/Ancient history": {
+"lv": 2,
+"ko": "고대사",
+"kind": "full",
+"h": "12482147cd84",
+"e": "57be1c649bd4"
+},
+"02 History/05 Ancient history/Ancient Rome": {
+"lv": 3,
+"ko": "고대 로마",
+"kind": "sum",
+"h": "7fc0a8f7d77b",
+"e": "dd44ad01ffb2"
+},
+"02 History/06 Post-classical history/Byzantine Empire": {
+"lv": 3,
+"ko": "비잔티움 제국",
+"kind": "sum",
+"h": "939392a25020",
+"e": "43fdad81dbad"
+},
+"02 History/06 Post-classical history/Ottoman Empire": {
+"lv": 3,
+"ko": "오스만 제국",
+"kind": "sum",
+"h": "963afc43cf42",
+"e": "fc22b1bd0980"
+},
+"02 History/06 Post-classical history/Post-classical history": {
+"lv": 2,
+"ko": "후고전기 역사",
+"kind": "full",
+"h": "2c7d4db90c56",
+"e": "bb4405b249f2"
+},
+"02 History/07 Modern history/Cold War": {
+"lv": 3,
+"ko": "냉전",
+"kind": "sum",
+"h": "9dff30a7a758",
+"e": "40c956640ce5"
+},
+"02 History/07 Modern history/Early modern period": {
+"lv": 2,
+"ko": "근세",
+"kind": "full",
+"h": "44fc9c3359b7",
+"e": "c7f66b002eae"
+},
+"02 History/07 Modern history/French Revolution": {
+"lv": 3,
+"ko": "프랑스 혁명",
+"kind": "sum",
+"h": "670963c37e81",
+"e": "13247f460b05"
+},
+"02 History/07 Modern history/Industrial Revolution": {
+"lv": 3,
+"ko": "산업혁명",
+"kind": "full",
+"h": "7e104f61c1ab",
+"e": "2ece21692161"
+},
+"02 History/07 Modern history/Modern era": {
+"lv": 2,
+"ko": "근대",
+"kind": "full",
+"h": "0259b72b1da3",
+"e": "3f77fda645da"
+},
+"02 History/07 Modern history/Soviet Union": {
+"lv": 3,
+"ko": "소련",
+"kind": "sum",
+"h": "fbad05d62ae0",
+"e": "482271e2265b"
+},
+"02 History/07 Modern history/World War I": {
+"lv": 3,
+"ko": "제1차 세계 대전",
+"kind": "sum",
+"h": "7d268219de4d",
+"e": "3daa267a0561"
+},
+"02 History/07 Modern history/World War II": {
+"lv": 3,
+"ko": "제2차 세계 대전",
+"kind": "full",
+"h": "b15b726c4315",
+"e": "cb0c77dac329"
+},
+"03 Geography/01 General/Geography": {
+"lv": 2,
+"ko": "지리학",
+"kind": "full",
+"h": "7a06d7707c25",
+"e": "74d3c7359af4"
+},
+"03 Geography/02 Continents and regions/Africa": {
+"lv": 2,
+"ko": "아프리카",
+"kind": "full",
+"h": "a6de43bdd63d",
+"e": "814c30e12527"
+},
+"03 Geography/02 Continents and regions/Asia": {
+"lv": 2,
+"ko": "아시아",
+"kind": "full",
+"h": "05bc17b8f25a",
+"e": "32d483936a3e"
+},
+"03 Geography/02 Continents and regions/Europe": {
+"lv": 2,
+"ko": "유럽",
+"kind": "full",
+"h": "6a9fb163cadf",
+"e": "f7357cba7dcd"
+},
+"03 Geography/02 Continents and regions/North America": {
+"lv": 2,
+"ko": "북아메리카",
+"kind": "full",
+"h": "1cfce0ff3d78",
+"e": "6638bc575851"
+},
+"03 Geography/02 Continents and regions/Oceania": {
+"lv": 2,
+"ko": "오세아니아",
+"kind": "full",
+"h": "bf1fa3a0b55c",
+"e": "7e37386132eb"
+},
+"03 Geography/02 Continents and regions/South America": {
+"lv": 2,
+"ko": "남아메리카",
+"kind": "full",
+"h": "6b89866b1dd8",
+"e": "91c2b763ccff"
+},
+"03 Geography/03 Countries/Australia": {
+"lv": 3,
+"ko": "오스트레일리아",
+"kind": "sum",
+"h": "9623aee5d059",
+"e": "5a108bf26a70"
+},
+"03 Geography/03 Countries/Canada": {
+"lv": 3,
+"ko": "캐나다",
+"kind": "sum",
+"h": "13797b474000",
+"e": "95c193a4e15c"
+},
+"03 Geography/03 Countries/China": {
+"lv": 3,
+"ko": "중국",
+"kind": "sum",
+"h": "2e7a0a5b334a",
+"e": "2fc841732434"
+},
+"03 Geography/03 Countries/France": {
+"lv": 3,
+"ko": "프랑스",
+"kind": "sum",
+"h": "b23b6d35bec8",
+"e": "c0ee3cfec852"
+},
+"03 Geography/03 Countries/Germany": {
+"lv": 3,
+"ko": "독일",
+"kind": "sum",
+"h": "6c98132167e4",
+"e": "a9780626d667"
+},
+"03 Geography/03 Countries/Italy": {
+"lv": 3,
+"ko": "이탈리아",
+"kind": "sum",
+"h": "a81aad0971d9",
+"e": "df89c72f7c81"
+},
+"03 Geography/03 Countries/Japan": {
+"lv": 3,
+"ko": "일본",
+"kind": "sum",
+"h": "da3f96f74983",
+"e": "f98040919cf2"
+},
+"03 Geography/03 Countries/Mexico": {
+"lv": 3,
+"ko": "멕시코",
+"kind": "sum",
+"h": "a66df453b0b7",
+"e": "c990d6d54e54"
+},
+"03 Geography/03 Countries/Russia": {
+"lv": 3,
+"ko": "러시아",
+"kind": "sum",
+"h": "8db36586dbb2",
+"e": "6b0e62e898b6"
+},
+"03 Geography/03 Countries/Turkey": {
+"lv": 3,
+"ko": "튀르키예",
+"kind": "sum",
+"h": "855562d68aa6",
+"e": "78c0bcc40723"
+},
+"03 Geography/03 Countries/United Kingdom": {
+"lv": 3,
+"ko": "영국",
+"kind": "sum",
+"h": "0ce7c2bc3aea",
+"e": "5245e5d1f6e9"
+},
+"03 Geography/03 Countries/United States": {
+"lv": 3,
+"ko": "미국",
+"kind": "sum",
+"h": "24bc3eb0309f",
+"e": "53cbf283c870"
+},
+"03 Geography/04 Terrestrial features/Land": {
+"lv": 2,
+"ko": "육지",
+"kind": "full",
+"h": "eac8650da05c",
+"e": "9fce246f3505"
+},
+"03 Geography/05 Hydrological features/Ocean": {
+"lv": 2,
+"ko": "대양",
+"kind": "full",
+"h": "814092109455",
+"e": "cc32bb814d25"
+},
+"03 Geography/06 Human settlements/Human settlement": {
+"lv": 2,
+"ko": "인간 정주지",
+"kind": "full",
+"h": "87036f6c9ef4",
+"e": "9a2368b0bf15"
+},
+"04 Arts/01 General/Art": {
+"lv": 3,
+"ko": "예술",
+"kind": "sum",
+"h": "491e197d5de3",
+"e": "ff145f2c8ee5"
+},
+"04 Arts/01 General/The arts": {
+"lv": 2,
+"ko": "예술",
+"kind": "full",
+"h": "4a2db30e4c1c",
+"e": "8eb231083d18"
+},
+"04 Arts/03 Architecture/Architecture": {
+"lv": 2,
+"ko": "건축",
+"kind": "full",
+"h": "0d13305d2c10",
+"e": "80b2281447a0"
+},
+"04 Arts/04 Literature/Literature": {
+"lv": 2,
+"ko": "문학",
+"kind": "full",
+"h": "58731e8205ef",
+"e": "3fb3d57a88c1"
+},
+"04 Arts/04 Literature/Poetry": {
+"lv": 3,
+"ko": "시",
+"kind": "sum",
+"h": "ee48444b624b",
+"e": "50823b9258b6"
+},
+"04 Arts/05 Music/Music": {
+"lv": 2,
+"ko": "음악",
+"kind": "full",
+"h": "0578d497aa1c",
+"e": "826267f611b9"
+},
+"04 Arts/06 Performing arts/Dance": {
+"lv": 3,
+"ko": "춤",
+"kind": "sum",
+"h": "ccdd433b4850",
+"e": "e9b139665598"
+},
+"04 Arts/06 Performing arts/Performing arts": {
+"lv": 2,
+"ko": "공연 예술",
+"kind": "full",
+"h": "93aa6623cad1",
+"e": "73ad5595fbc0"
+},
+"04 Arts/07 Visual arts/Film": {
+"lv": 3,
+"ko": "영화",
+"kind": "sum",
+"h": "b0f66b035c29",
+"e": "982d6230a9da"
+},
+"04 Arts/07 Visual arts/Visual arts": {
+"lv": 2,
+"ko": "시각 예술",
+"kind": "full",
+"h": "0fad897b1dbe",
+"e": "81f51672d92e"
+},
+"05 Everyday life/01 General/Clothing": {
+"lv": 2,
+"ko": "의복",
+"kind": "full",
+"h": "6d6dcae32727",
+"e": "debc93a8dbc1"
+},
+"05 Everyday life/01 General/Home": {
+"lv": 2,
+"ko": "집",
+"kind": "full",
+"h": "42ebfab0a971",
+"e": "8aaba9a0e6f9"
+},
+"05 Everyday life/02 Family, kinship and friendship/Family": {
+"lv": 2,
+"ko": "가족",
+"kind": "full",
+"h": "8a6c97152ac1",
+"e": "9b827c5f2f4c"
+},
+"05 Everyday life/05 Food and drink/Food": {
+"lv": 2,
+"ko": "음식",
+"kind": "full",
+"h": "52802bd81167",
+"e": "4d49ad4c9c76"
+},
+"05 Everyday life/05 Food and drink/Maize": {
+"lv": 3,
+"ko": "옥수수",
+"kind": "sum",
+"h": "6c6149a0d3b1",
+"e": "f77288415783"
+},
+"05 Everyday life/05 Food and drink/Milk": {
+"lv": 3,
+"ko": "우유",
+"kind": "sum",
+"h": "241cc1dd2aa4",
+"e": "2e50ed45057a"
+},
+"05 Everyday life/05 Food and drink/Tea": {
+"lv": 3,
+"ko": "차",
+"kind": "sum",
+"h": "57fee11c402c",
+"e": "2c3fc27b4bb9"
+},
+"05 Everyday life/06 Recreation and entertainment/Association football": {
+"lv": 3,
+"ko": "축구",
+"kind": "sum",
+"h": "3195aa30243d",
+"e": "9738373aa07c"
+},
+"05 Everyday life/06 Recreation and entertainment/Entertainment": {
+"lv": 2,
+"ko": "오락",
+"kind": "full",
+"h": "e15835553fb8",
+"e": "ac413b61e7c0"
+},
+"05 Everyday life/06 Recreation and entertainment/Game": {
+"lv": 2,
+"ko": "게임",
+"kind": "full",
+"h": "d4671e3a5b9e",
+"e": "472086c9265e"
+},
+"05 Everyday life/06 Recreation and entertainment/Sport": {
+"lv": 3,
+"ko": "스포츠",
+"kind": "sum",
+"h": "2992b77ef0be",
+"e": "50fed72d18ca"
+},
+"06 Philosophy and religion/01 General/Philosophy": {
+"lv": 2,
+"ko": "철학",
+"kind": "full",
+"h": "d61b57b15e6e",
+"e": "7197737b2e94"
+},
+"06 Philosophy and religion/02 Philosophical branches and concepts/Ethics": {
+"lv": 2,
+"ko": "윤리학",
+"kind": "full",
+"h": "38a2575bfb0c",
+"e": "7a8c5016428a"
+},
+"06 Philosophy and religion/02 Philosophical branches and concepts/Knowledge": {
+"lv": 2,
+"ko": "지식",
+"kind": "full",
+"h": "690ec178d68d",
+"e": "c9877b17d804"
+},
+"06 Philosophy and religion/02 Philosophical branches and concepts/Logic": {
+"lv": 2,
+"ko": "논리학",
+"kind": "full",
+"h": "cf76d86853f4",
+"e": "a268d89f3224"
+},
+"06 Philosophy and religion/05 Religion/Deity": {
+"lv": 2,
+"ko": "신",
+"kind": "full",
+"h": "2d04f8650d6d",
+"e": "a10997758c26"
+},
+"06 Philosophy and religion/05 Religion/God": {
+"lv": 3,
+"ko": "신",
+"kind": "sum",
+"h": "8df01c8d87dc",
+"e": "b615dfe35ff3"
+},
+"06 Philosophy and religion/05 Religion/Religion": {
+"lv": 2,
+"ko": "종교",
+"kind": "full",
+"h": "5baf633752b0",
+"e": "f68ff90bdd8b"
+},
+"06 Philosophy and religion/06 Abrahamic religions/Bible": {
+"lv": 3,
+"ko": "성경",
+"kind": "sum",
+"h": "97b7d4f5856e",
+"e": "f25e3010f442"
+},
+"06 Philosophy and religion/06 Abrahamic religions/Christianity": {
+"lv": 3,
+"ko": "기독교",
+"kind": "sum",
+"h": "55b55cfcedf7",
+"e": "8a2bf0734979"
+},
+"06 Philosophy and religion/06 Abrahamic religions/Islam": {
+"lv": 3,
+"ko": "이슬람교",
+"kind": "sum",
+"h": "4f99eaf00c08",
+"e": "ba23ded337e4"
+},
+"06 Philosophy and religion/06 Abrahamic religions/Judaism": {
+"lv": 3,
+"ko": "유대교",
+"kind": "sum",
+"h": "efc592729c55",
+"e": "35b4c55ee409"
+},
+"06 Philosophy and religion/08 Indian religions/Buddhism": {
+"lv": 3,
+"ko": "불교",
+"kind": "sum",
+"h": "5053c38be9ce",
+"e": "6aea54c3efbe"
+},
+"06 Philosophy and religion/08 Indian religions/Hinduism": {
+"lv": 3,
+"ko": "힌두교",
+"kind": "sum",
+"h": "cbee077cf4ee",
+"e": "ae2c970dd84e"
+},
+"07 Society and social sciences/01 General/Communication": {
+"lv": 2,
+"ko": "의사소통",
+"kind": "full",
+"h": "a3708b02211c",
+"e": "3a8195ec0b78"
+},
+"07 Society and social sciences/01 General/Culture": {
+"lv": 2,
+"ko": "문화",
+"kind": "full",
+"h": "3952711651d8",
+"e": "526dc36fd1c9"
+},
+"07 Society and social sciences/01 General/Ethnicity": {
+"lv": 2,
+"ko": "민족성",
+"kind": "full",
+"h": "aca0d7b6fd90",
+"e": "1bf464585b1f"
+},
+"07 Society and social sciences/01 General/Folklore": {
+"lv": 2,
+"ko": "민속",
+"kind": "full",
+"h": "53ffac6b24ea",
+"e": "a411f194c157"
+},
+"07 Society and social sciences/01 General/Society": {
+"lv": 2,
+"ko": "사회",
+"kind": "full",
+"h": "eee6f8de6504",
+"e": "04853fa2a957"
+},
+"07 Society and social sciences/02 Politics and government/Democracy": {
+"lv": 3,
+"ko": "민주주의",
+"kind": "full",
+"h": "08f4aee8b8d2",
+"e": "d6bfc683f57e"
+},
+"07 Society and social sciences/02 Politics and government/European Union": {
+"lv": 3,
+"ko": "유럽연합",
+"kind": "sum",
+"h": "a4cec79544ed",
+"e": "9030c07abdf0"
+},
+"07 Society and social sciences/02 Politics and government/Government": {
+"lv": 2,
+"ko": "정부",
+"kind": "full",
+"h": "691746cf824f",
+"e": "6aa2c0111562"
+},
+"07 Society and social sciences/02 Politics and government/Politics": {
+"lv": 2,
+"ko": "정치",
+"kind": "full",
+"h": "d220309b40ca",
+"e": "3a31eb1eb376"
+},
+"07 Society and social sciences/02 Politics and government/State (polity)": {
+"lv": 2,
+"ko": "국가 (State (polity))",
+"kind": "full",
+"h": "40e67586231a",
+"e": "4283cfa1b23b"
+},
+"07 Society and social sciences/02 Politics and government/United Nations": {
+"lv": 3,
+"ko": "국제연합",
+"kind": "sum",
+"h": "fb531d08de01",
+"e": "c37098d14775"
+},
+"07 Society and social sciences/03 Conflict/War": {
+"lv": 2,
+"ko": "전쟁",
+"kind": "full",
+"h": "8415e7ff0d8a",
+"e": "3e1342db5f4b"
+},
+"07 Society and social sciences/04 Education/Education": {
+"lv": 2,
+"ko": "교육",
+"kind": "full",
+"h": "303676a756f1",
+"e": "399d19b2b0c5"
+},
+"07 Society and social sciences/05 Business and economics/Agriculture": {
+"lv": 2,
+"ko": "농업",
+"kind": "full",
+"h": "16d48a859b00",
+"e": "4a66bc4bb4c9"
+},
+"07 Society and social sciences/05 Business and economics/Economics": {
+"lv": 2,
+"ko": "경제학",
+"kind": "full",
+"h": "f39d811339db",
+"e": "b7c6212e7cbe"
+},
+"07 Society and social sciences/05 Business and economics/Manufacturing": {
+"lv": 2,
+"ko": "제조업",
+"kind": "full",
+"h": "9b862edb5db6",
+"e": "f98064a52dd1"
+},
+"07 Society and social sciences/05 Business and economics/Money": {
+"lv": 3,
+"ko": "화폐",
+"kind": "sum",
+"h": "bb2931cc07d6",
+"e": "ad8600bae6be"
+},
+"07 Society and social sciences/05 Business and economics/Trade": {
+"lv": 2,
+"ko": "무역",
+"kind": "full",
+"h": "db686e05084c",
+"e": "8ddc3fb7d918"
+},
+"07 Society and social sciences/07 Law/Law": {
+"lv": 2,
+"ko": "법",
+"kind": "full",
+"h": "4f56feb5a922",
+"e": "405d83469180"
+},
+"07 Society and social sciences/08 Psychology/Emotion": {
+"lv": 2,
+"ko": "감정",
+"kind": "full",
+"h": "f727edb0fea5",
+"e": "80dc544f2717"
+},
+"07 Society and social sciences/08 Psychology/Mind": {
+"lv": 2,
+"ko": "마음",
+"kind": "full",
+"h": "98d99a21bd5a",
+"e": "7af25e7f267f"
+},
+"07 Society and social sciences/08 Psychology/Psychology": {
+"lv": 2,
+"ko": "심리학",
+"kind": "full",
+"h": "4150f84600ca",
+"e": "6bba78682212"
+},
+"07 Society and social sciences/09 Language/Language": {
+"lv": 2,
+"ko": "언어",
+"kind": "full",
+"h": "517b344a2c20",
+"e": "a985a05dbd2f"
+},
+"07 Society and social sciences/09 Language/Linguistics": {
+"lv": 3,
+"ko": "언어학",
+"kind": "sum",
+"h": "8e12fec20dcb",
+"e": "2806ca5a343f"
+},
+"07 Society and social sciences/10 Specific languages/Arabic": {
+"lv": 3,
+"ko": "아랍어",
+"kind": "sum",
+"h": "05f97f5528f5",
+"e": "4efdae2623a5"
+},
+"07 Society and social sciences/10 Specific languages/Chinese language": {
+"lv": 3,
+"ko": "중국어",
+"kind": "sum",
+"h": "9fabbc618eb0",
+"e": "1f2a1e9cd5f7"
+},
+"07 Society and social sciences/10 Specific languages/English language": {
+"lv": 3,
+"ko": "영어",
+"kind": "sum",
+"h": "c9558f3ae4dd",
+"e": "537493507fc6"
+},
+"07 Society and social sciences/10 Specific languages/French language": {
+"lv": 3,
+"ko": "프랑스어",
+"kind": "sum",
+"h": "94bc32e4bb10",
+"e": "4fef0875558a"
+},
+"07 Society and social sciences/10 Specific languages/German language": {
+"lv": 3,
+"ko": "독일어",
+"kind": "sum",
+"h": "b24829184ae0",
+"e": "d220d07cfd63"
+},
+"07 Society and social sciences/10 Specific languages/Greek language": {
+"lv": 3,
+"ko": "그리스어",
+"kind": "sum",
+"h": "730df5cf129f",
+"e": "7846929b6ec6"
+},
+"07 Society and social sciences/10 Specific languages/Japanese language": {
+"lv": 3,
+"ko": "일본어",
+"kind": "sum",
+"h": "8ee388fd2181",
+"e": "6d6a4ef997f2"
+},
+"07 Society and social sciences/10 Specific languages/Latin": {
+"lv": 3,
+"ko": "라틴어",
+"kind": "sum",
+"h": "766a6841de1b",
+"e": "0b85b40ec17b"
+},
+"07 Society and social sciences/10 Specific languages/Portuguese language": {
+"lv": 3,
+"ko": "포르투갈어",
+"kind": "sum",
+"h": "448b8b2b69ae",
+"e": "bf1c66355f6b"
+},
+"07 Society and social sciences/10 Specific languages/Russian language": {
+"lv": 3,
+"ko": "러시아어",
+"kind": "sum",
+"h": "61021602f8b4",
+"e": "473b127d4d58"
+},
+"07 Society and social sciences/10 Specific languages/Spanish language": {
+"lv": 3,
+"ko": "스페인어",
+"kind": "sum",
+"h": "dc7a8a83e918",
+"e": "5610dbfe685b"
+},
+"07 Society and social sciences/11 Writing/Writing": {
+"lv": 2,
+"ko": "쓰기",
+"kind": "full",
+"h": "a33d067371ab",
+"e": "167c4be133ef"
+},
+"07 Society and social sciences/12 Media/Mass media": {
+"lv": 2,
+"ko": "매스 미디어",
+"kind": "full",
+"h": "1adfbcfb4a6c",
+"e": "392a2827206e"
+},
+"08 Health, medicine and disease/01 Illness and injury/Cancer": {
+"lv": 3,
+"ko": "암",
+"kind": "sum",
+"h": "c98942239eb1",
+"e": "06009ac282a4"
+},
+"08 Health, medicine and disease/01 Illness and injury/Disease": {
+"lv": 2,
+"ko": "질병",
+"kind": "full",
+"h": "e101f1259dea",
+"e": "9486cd72d01d"
+},
+"08 Health, medicine and disease/01 Illness and injury/HIV-AIDS": {
+"lv": 3,
+"ko": "HIV/에이즈",
+"kind": "sum",
+"h": "483ca35a59b4",
+"e": "cc8fed59c2c9"
+},
+"08 Health, medicine and disease/01 Illness and injury/Malaria": {
+"lv": 3,
+"ko": "말라리아",
+"kind": "sum",
+"h": "18502d847c87",
+"e": "4e2cf5db9510"
+},
+"08 Health, medicine and disease/01 Illness and injury/Tuberculosis": {
+"lv": 3,
+"ko": "결핵",
+"kind": "sum",
+"h": "fa31b76e6999",
+"e": "be5684171931"
+},
+"08 Health, medicine and disease/02 Health, fitness, and medicine/Health": {
+"lv": 3,
+"ko": "건강",
+"kind": "sum",
+"h": "c818310c582d",
+"e": "93d666d179b6"
+},
+"08 Health, medicine and disease/02 Health, fitness, and medicine/Medicine": {
+"lv": 2,
+"ko": "의학",
+"kind": "full",
+"h": "2e28feb17e64",
+"e": "0a7edbd1c40e"
+},
+"09 Science/01 General/Science": {
+"lv": 2,
+"ko": "과학",
+"kind": "full",
+"h": "efc0837871ec",
+"e": "596deed7c943"
+},
+"09 Science/02 Astronomy/Astronomy": {
+"lv": 2,
+"ko": "천문학",
+"kind": "full",
+"h": "d88a18a48584",
+"e": "cb57f4ffbc03"
+},
+"09 Science/02 Astronomy/Black hole": {
+"lv": 3,
+"ko": "블랙홀",
+"kind": "sum",
+"h": "57573da30b27",
+"e": "f41720364987"
+},
+"09 Science/02 Astronomy/Earth": {
+"lv": 2,
+"ko": "지구",
+"kind": "full",
+"h": "c8b0ebe35ed6",
+"e": "e9b045028ef7"
+},
+"09 Science/02 Astronomy/Jupiter": {
+"lv": 3,
+"ko": "목성",
+"kind": "sum",
+"h": "9713a903c681",
+"e": "3555394bfa29"
+},
+"09 Science/02 Astronomy/Mars": {
+"lv": 3,
+"ko": "화성",
+"kind": "sum",
+"h": "d26d93df255d",
+"e": "75ed788b48e1"
+},
+"09 Science/02 Astronomy/Mercury (planet)": {
+"lv": 3,
+"ko": "수성",
+"kind": "sum",
+"h": "8fc26c34d111",
+"e": "c37ee0563d48"
+},
+"09 Science/02 Astronomy/Moon": {
+"lv": 2,
+"ko": "달",
+"kind": "full",
+"h": "3dfe4fc20771",
+"e": "ae29b3ce56f1"
+},
+"09 Science/02 Astronomy/Neptune": {
+"lv": 3,
+"ko": "해왕성",
+"kind": "sum",
+"h": "5f706a0c9585",
+"e": "3d2868f1199b"
+},
+"09 Science/02 Astronomy/Planet": {
+"lv": 3,
+"ko": "행성",
+"kind": "sum",
+"h": "e6600675ed55",
+"e": "9b5ebdbf678f"
+},
+"09 Science/02 Astronomy/Saturn": {
+"lv": 3,
+"ko": "토성",
+"kind": "sum",
+"h": "4d1bbc499393",
+"e": "182bf334e9c6"
+},
+"09 Science/02 Astronomy/Solar System": {
+"lv": 2,
+"ko": "태양계",
+"kind": "full",
+"h": "d04342995174",
+"e": "43a56ad08ea4"
+},
+"09 Science/02 Astronomy/Star": {
+"lv": 3,
+"ko": "항성",
+"kind": "sum",
+"h": "cbdaee7f91b6",
+"e": "4e0d825fb2bc"
+},
+"09 Science/02 Astronomy/Sun": {
+"lv": 2,
+"ko": "태양",
+"kind": "full",
+"h": "f74d111bbc65",
+"e": "eb3ed1f4ef8d"
+},
+"09 Science/02 Astronomy/Universe": {
+"lv": 2,
+"ko": "우주",
+"kind": "full",
+"h": "82696a31db52",
+"e": "c1229b3bab68"
+},
+"09 Science/02 Astronomy/Uranus": {
+"lv": 3,
+"ko": "천왕성",
+"kind": "sum",
+"h": "c07ca7042c4a",
+"e": "1fd9698c64fb"
+},
+"09 Science/02 Astronomy/Venus": {
+"lv": 3,
+"ko": "금성",
+"kind": "sum",
+"h": "142c4e5e2e93",
+"e": "3c92e5cd19e0"
+},
+"09 Science/03 Physics/Atom": {
+"lv": 3,
+"ko": "원자",
+"kind": "sum",
+"h": "927ab6e2c848",
+"e": "d233121b3e27"
+},
+"09 Science/03 Physics/Electricity": {
+"lv": 2,
+"ko": "전기",
+"kind": "full",
+"h": "6936bc2d1cc7",
+"e": "40f98982de60"
+},
+"09 Science/03 Physics/Energy": {
+"lv": 2,
+"ko": "에너지",
+"kind": "full",
+"h": "204cffcd2404",
+"e": "6c725be01312"
+},
+"09 Science/03 Physics/Matter": {
+"lv": 2,
+"ko": "물질",
+"kind": "full",
+"h": "c7ca450d3ecc",
+"e": "6e3b6e6474a2"
+},
+"09 Science/03 Physics/Physics": {
+"lv": 2,
+"ko": "물리학",
+"kind": "full",
+"h": "2167fcbbc573",
+"e": "b485eb809f65"
+},
+"09 Science/03 Physics/Time": {
+"lv": 2,
+"ko": "시간",
+"kind": "full",
+"h": "4fa6c99f9613",
+"e": "5533d1780b04"
+},
+"09 Science/03 Physics/Year": {
+"lv": 3,
+"ko": "해, 연",
+"kind": "sum",
+"h": "93ad90ba512a",
+"e": "8b6a47534137"
+},
+"09 Science/04 Biology/Biology": {
+"lv": 2,
+"ko": "생물학",
+"kind": "full",
+"h": "91fc11d19d03",
+"e": "424e5ca79fd2"
+},
+"09 Science/04 Biology/Cell (biology)": {
+"lv": 2,
+"ko": "세포 (Cell (biology))",
+"kind": "full",
+"h": "ec43f1c7fb69",
+"e": "e2f4048c61b5"
+},
+"09 Science/04 Biology/Death": {
+"lv": 2,
+"ko": "죽음",
+"kind": "full",
+"h": "d3e7cc4385f0",
+"e": "6b04f5c82901"
+},
+"09 Science/04 Biology/Ecology": {
+"lv": 2,
+"ko": "생태학",
+"kind": "full",
+"h": "86471d3feb60",
+"e": "b79c2975e77e"
+},
+"09 Science/04 Biology/Evolution": {
+"lv": 2,
+"ko": "진화",
+"kind": "full",
+"h": "fda1bd411906",
+"e": "7657d12d5314"
+},
+"09 Science/04 Biology/Life": {
+"lv": 2,
+"ko": "생명",
+"kind": "full",
+"h": "39bb5e7f9aa1",
+"e": "8814b83517f0"
+},
+"09 Science/05 Specific organisms/Animal": {
+"lv": 2,
+"ko": "동물",
+"kind": "full",
+"h": "434ade2e6fcb",
+"e": "f01485e0f185"
+},
+"09 Science/05 Specific organisms/Bird": {
+"lv": 3,
+"ko": "조류",
+"kind": "sum",
+"h": "07f7b5e7da3f",
+"e": "0107828d8cee"
+},
+"09 Science/05 Specific organisms/Cat": {
+"lv": 3,
+"ko": "고양이",
+"kind": "sum",
+"h": "b7bd99b53a8c",
+"e": "f492cd035b03"
+},
+"09 Science/05 Specific organisms/Cattle": {
+"lv": 3,
+"ko": "소",
+"kind": "sum",
+"h": "dc34cfe71103",
+"e": "ab42e563ddd6"
+},
+"09 Science/05 Specific organisms/Dog": {
+"lv": 3,
+"ko": "개",
+"kind": "sum",
+"h": "a1a39279682f",
+"e": "e2f884bbf652"
+},
+"09 Science/05 Specific organisms/Fish": {
+"lv": 3,
+"ko": "어류",
+"kind": "sum",
+"h": "ac543a0e8753",
+"e": "9d8836b0003e"
+},
+"09 Science/05 Specific organisms/Horse": {
+"lv": 3,
+"ko": "말",
+"kind": "sum",
+"h": "29f10951f3b7",
+"e": "b6602055b7ac"
+},
+"09 Science/05 Specific organisms/Human": {
+"lv": 2,
+"ko": "인간",
+"kind": "full",
+"h": "548ec97db47a",
+"e": "979d99d0ee7c"
+},
+"09 Science/05 Specific organisms/Plant": {
+"lv": 2,
+"ko": "식물",
+"kind": "full",
+"h": "d0d76e9fbb07",
+"e": "a6bfe5525b41"
+},
+"09 Science/05 Specific organisms/Tree": {
+"lv": 3,
+"ko": "나무",
+"kind": "sum",
+"h": "258dcc7ce243",
+"e": "c899978200e0"
+},
+"09 Science/07 Animal anatomy/Eye": {
+"lv": 3,
+"ko": "눈",
+"kind": "sum",
+"h": "16c78a2d848c",
+"e": "0afbeb62eb81"
+},
+"09 Science/09 Physiology/Photosynthesis": {
+"lv": 3,
+"ko": "광합성",
+"kind": "sum",
+"h": "6a4cff236a47",
+"e": "b98656691e07"
+},
+"09 Science/09 Physiology/Reproduction": {
+"lv": 2,
+"ko": "생식",
+"kind": "full",
+"h": "8676179c0c00",
+"e": "243207f32085"
+},
+"09 Science/10 Chemistry/Chemical element": {
+"lv": 2,
+"ko": "화학 원소",
+"kind": "full",
+"h": "67e25135b78a",
+"e": "97ae8f3414ac"
+},
+"09 Science/10 Chemistry/Chemistry": {
+"lv": 2,
+"ko": "화학",
+"kind": "full",
+"h": "8e064d3eaeed",
+"e": "0e9f9a84c944"
+},
+"09 Science/10 Chemistry/Fire": {
+"lv": 2,
+"ko": "불",
+"kind": "full",
+"h": "dc38ea4f714a",
+"e": "0a4d6b00d496"
+},
+"09 Science/10 Chemistry/Gold": {
+"lv": 3,
+"ko": "금",
+"kind": "sum",
+"h": "262c17753f56",
+"e": "c74d9262a676"
+},
+"09 Science/10 Chemistry/Iron": {
+"lv": 3,
+"ko": "철",
+"kind": "sum",
+"h": "0bcb3bd947a5",
+"e": "b4065bf536d5"
+},
+"09 Science/10 Chemistry/Metal": {
+"lv": 2,
+"ko": "금속",
+"kind": "full",
+"h": "707c27189c35",
+"e": "f2937754b0c9"
+},
+"09 Science/10 Chemistry/Water": {
+"lv": 2,
+"ko": "물",
+"kind": "full",
+"h": "e337550a599c",
+"e": "21f39094f7a7"
+},
+"09 Science/11 Earth science/Atmosphere of Earth": {
+"lv": 2,
+"ko": "지구 대기",
+"kind": "full",
+"h": "c82a8ea4269d",
+"e": "8d53ed0f2af9"
+},
+"09 Science/11 Earth science/Climate": {
+"lv": 2,
+"ko": "기후",
+"kind": "full",
+"h": "db50e912124a",
+"e": "20a93ae304e0"
+},
+"09 Science/11 Earth science/Geology": {
+"lv": 2,
+"ko": "지질학",
+"kind": "full",
+"h": "f4facd2bbff7",
+"e": "266bc5e5fb70"
+},
+"09 Science/11 Earth science/Rain": {
+"lv": 3,
+"ko": "비",
+"kind": "sum",
+"h": "05c307d2c8ef",
+"e": "3e89f2f5a6c3"
+},
+"10 Technology/01 General/Engineering": {
+"lv": 2,
+"ko": "공학",
+"kind": "full",
+"h": "e5518e306b43",
+"e": "2c5abe975de4"
+},
+"10 Technology/01 General/Technology": {
+"lv": 2,
+"ko": "기술",
+"kind": "full",
+"h": "b3fba3a31af7",
+"e": "86822b7dafe8"
+},
+"10 Technology/05 Tools and machinery/Machine": {
+"lv": 2,
+"ko": "기계",
+"kind": "full",
+"h": "43ffb0c9791c",
+"e": "5f67a2d98669"
+},
+"10 Technology/05 Tools and machinery/Tool": {
+"lv": 2,
+"ko": "도구",
+"kind": "full",
+"h": "07f950dad05d",
+"e": "b588912d5276"
+},
+"10 Technology/06 Media and communication/Book": {
+"lv": 3,
+"ko": "책",
+"kind": "sum",
+"h": "9a1a731ad963",
+"e": "18e2d0eca99a"
+},
+"10 Technology/06 Media and communication/Internet": {
+"lv": 3,
+"ko": "인터넷",
+"kind": "sum",
+"h": "bf1e23b63120",
+"e": "636b74fa2732"
+},
+"10 Technology/06 Media and communication/Telephone": {
+"lv": 3,
+"ko": "전화",
+"kind": "sum",
+"h": "3c6283bb60ff",
+"e": "d1ac74f4f4ba"
+},
+"10 Technology/06 Media and communication/Television": {
+"lv": 3,
+"ko": "텔레비전",
+"kind": "sum",
+"h": "2e2a8a7ec95a",
+"e": "5d5d9f271db3"
+},
+"10 Technology/07 Computing and information technology/Artificial intelligence": {
+"lv": 3,
+"ko": "인공지능",
+"kind": "sum",
+"h": "6ae385cc82e6",
+"e": "b1cc9ba336f0"
+},
+"10 Technology/07 Computing and information technology/Computer": {
+"lv": 3,
+"ko": "컴퓨터",
+"kind": "full",
+"h": "bd1c84bb2667",
+"e": "b394b9671043"
+},
+"10 Technology/10 Transportation/Bicycle": {
+"lv": 3,
+"ko": "자전거",
+"kind": "sum",
+"h": "aa464dae24f3",
+"e": "af3a6bd0d239"
+},
+"10 Technology/10 Transportation/Bridge": {
+"lv": 3,
+"ko": "다리",
+"kind": "sum",
+"h": "559893aca46e",
+"e": "3d63ab0f1127"
+},
+"10 Technology/10 Transportation/Car": {
+"lv": 3,
+"ko": "자동차",
+"kind": "sum",
+"h": "03fb96b27087",
+"e": "3e3563286a8a"
+},
+"10 Technology/10 Transportation/Train": {
+"lv": 3,
+"ko": "열차",
+"kind": "sum",
+"h": "a272353a148b",
+"e": "096d65156320"
+},
+"10 Technology/10 Transportation/Transport": {
+"lv": 2,
+"ko": "교통",
+"kind": "full",
+"h": "913475469998",
+"e": "0247dc663885"
+},
+"10 Technology/11 Navigation and timekeeping/Calendar": {
+"lv": 3,
+"ko": "달력",
+"kind": "sum",
+"h": "24d3ca5896a3",
+"e": "4fa97a3d6b72"
+},
+"10 Technology/13 Materials/Paper": {
+"lv": 3,
+"ko": "종이",
+"kind": "sum",
+"h": "54a0de790120",
+"e": "c002e0ae3d94"
+},
+"11 Mathematics/01 General/Mathematics": {
+"lv": 2,
+"ko": "수학",
+"kind": "full",
+"h": "28042fece6fa",
+"e": "d0c0442b0877"
+},
+"11 Mathematics/02 Counting and numbers/0": {
+"lv": 3,
+"ko": "0",
+"kind": "sum",
+"h": "c7786cf41f7e",
+"e": "4a8b47b09f63"
+},
+"11 Mathematics/02 Counting and numbers/Number": {
+"lv": 2,
+"ko": "수",
+"kind": "full",
+"h": "482318ee1159",
+"e": "280bcda43cca"
+},
+"11 Mathematics/02 Counting and numbers/Pi": {
+"lv": 3,
+"ko": "원주율",
+"kind": "sum",
+"h": "6bf976a31914",
+"e": "29635f146beb"
+},
+"11 Mathematics/03 Algebra/Algebra": {
+"lv": 2,
+"ko": "대수학",
+"kind": "full",
+"h": "1f2f3e557fc9",
+"e": "389b58c908ca"
+},
+"11 Mathematics/04 Analysis/Calculus": {
+"lv": 3,
+"ko": "미적분학",
+"kind": "sum",
+"h": "fb08ca65660d",
+"e": "da8e75ad26df"
+},
+"11 Mathematics/05 Arithmetic/Arithmetic": {
+"lv": 2,
+"ko": "산술",
+"kind": "full",
+"h": "2f9069164cdd",
+"e": "286f1686ad0b"
+},
+"11 Mathematics/06 Geometry and topology/Area": {
+"lv": 3,
+"ko": "넓이",
+"kind": "sum",
+"h": "5861e839a1e2",
+"e": "3306a83653e9"
+},
+"11 Mathematics/06 Geometry and topology/Geometry": {
+"lv": 2,
+"ko": "기하학",
+"kind": "full",
+"h": "be14d1f51bd5",
+"e": "2dcc0357c357"
+},
+"11 Mathematics/06 Geometry and topology/Triangle": {
+"lv": 3,
+"ko": "삼각형",
+"kind": "sum",
+"h": "21bea419c529",
+"e": "2ca4821099b1"
+},
+"11 Mathematics/07 Probability and statistics/Statistics": {
+"lv": 2,
+"ko": "통계학",
+"kind": "full",
+"h": "5ac0d49b594d",
+"e": "041fcaa3dec0"
+}
+}
