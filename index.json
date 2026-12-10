@@ -762,19 +762,124 @@
 "h": "4f56feb5a922",
 "e": "405d83469180"
 },
+"07 Society and social sciences/08 Psychology/Anger": {
+"lv": 3,
+"ko": "분노",
+"kind": "sum",
+"h": "0b81e01d5067",
+"e": "50501f369cef"
+},
+"07 Society and social sciences/08 Psychology/Cognition": {
+"lv": 3,
+"ko": "인지",
+"kind": "sum",
+"h": "c96f66db0222",
+"e": "a276826b2cd7"
+},
+"07 Society and social sciences/08 Psychology/Consciousness": {
+"lv": 3,
+"ko": "의식",
+"kind": "sum",
+"h": "4e4b3c3d7c25",
+"e": "292ed1156573"
+},
+"07 Society and social sciences/08 Psychology/Dream": {
+"lv": 3,
+"ko": "꿈",
+"kind": "sum",
+"h": "7128a62698e0",
+"e": "e52c40501038"
+},
 "07 Society and social sciences/08 Psychology/Emotion": {
 "lv": 2,
-"ko": "감정",
+"ko": "정서",
 "kind": "full",
-"h": "f727edb0fea5",
+"h": "d11915d3a794",
 "e": "80dc544f2717"
+},
+"07 Society and social sciences/08 Psychology/Fear": {
+"lv": 3,
+"ko": "공포",
+"kind": "sum",
+"h": "0a14bba8ef85",
+"e": "9b9c696fff1a"
+},
+"07 Society and social sciences/08 Psychology/Happiness": {
+"lv": 3,
+"ko": "행복",
+"kind": "sum",
+"h": "a59ba5e6df08",
+"e": "47f3fd1eb2b2"
+},
+"07 Society and social sciences/08 Psychology/Human behavior": {
+"lv": 3,
+"ko": "인간 행동",
+"kind": "sum",
+"h": "face8159c8d8",
+"e": "0d3da5791559"
+},
+"07 Society and social sciences/08 Psychology/Humour": {
+"lv": 3,
+"ko": "유머",
+"kind": "sum",
+"h": "f91e1bcdf786",
+"e": "097e0aebc117"
+},
+"07 Society and social sciences/08 Psychology/Imagination": {
+"lv": 3,
+"ko": "상상",
+"kind": "sum",
+"h": "bf270d816c45",
+"e": "4cb5f9c3fc1f"
+},
+"07 Society and social sciences/08 Psychology/Intelligence": {
+"lv": 3,
+"ko": "지능",
+"kind": "sum",
+"h": "8ff2a3bf07f1",
+"e": "675c89ab6f3f"
+},
+"07 Society and social sciences/08 Psychology/Learning": {
+"lv": 3,
+"ko": "학습",
+"kind": "sum",
+"h": "c949bea9905d",
+"e": "df1e20831638"
+},
+"07 Society and social sciences/08 Psychology/Love": {
+"lv": 3,
+"ko": "사랑",
+"kind": "sum",
+"h": "b8df82cb3fb2",
+"e": "9e4a298a477e"
+},
+"07 Society and social sciences/08 Psychology/Memory": {
+"lv": 3,
+"ko": "기억",
+"kind": "sum",
+"h": "b4eace88e419",
+"e": "fe912e0bcdc4"
 },
 "07 Society and social sciences/08 Psychology/Mind": {
 "lv": 2,
 "ko": "마음",
 "kind": "full",
-"h": "98d99a21bd5a",
+"h": "d128c221ad6b",
 "e": "7af25e7f267f"
+},
+"07 Society and social sciences/08 Psychology/Perception": {
+"lv": 3,
+"ko": "지각",
+"kind": "sum",
+"h": "c378fca54210",
+"e": "cde6d20f62ff"
+},
+"07 Society and social sciences/08 Psychology/Personality": {
+"lv": 3,
+"ko": "성격",
+"kind": "sum",
+"h": "cc6227d2c007",
+"e": "725ca0e43af3"
 },
 "07 Society and social sciences/08 Psychology/Psychology": {
 "lv": 2,
@@ -782,6 +887,20 @@
 "kind": "full",
 "h": "4150f84600ca",
 "e": "6bba78682212"
+},
+"07 Society and social sciences/08 Psychology/Sadness": {
+"lv": 3,
+"ko": "슬픔",
+"kind": "sum",
+"h": "a7f8692cfe9f",
+"e": "6ee9fbca185a"
+},
+"07 Society and social sciences/08 Psychology/Thought": {
+"lv": 3,
+"ko": "사고",
+"kind": "sum",
+"h": "28a15c0e77a4",
+"e": "92a6218bf6fb"
 },
 "07 Society and social sciences/09 Language/Language": {
 "lv": 2,
